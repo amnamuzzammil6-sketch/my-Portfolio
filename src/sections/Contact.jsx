@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { profile } from "../data/profile";
 import "./Contact.css";
 
@@ -39,37 +40,37 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="section page" aria-labelledby="contact-title">
-      <div className="contact-grid">
-        <div>
-          <h2 id="contact-title" className="section-title">
-            Get in touch
-          </h2>
-          <p className="contact-lede">
-            Hiring for a front-end or UX engineering role, or have a project in
-            mind? Send me a message, or email me directly at{" "}
-            <a href={`mailto:${profile.email}`} className="text-link">
-              {profile.email}
-            </a>
-            .
-          </p>
-        </div>
+    <section id="contact" className="section section-band contact" aria-labelledby="contact-title">
+      <div className="page contact-inner">
+        <span className="eyebrow">Contact</span>
+        <h2 id="contact-title" className="section-title">
+          Let's build something thoughtful.
+        </h2>
+        <p className="contact-lede">
+          Have a project, a question or an idea to share? Send me a message.
+        </p>
 
-        <form className="contact-form" onSubmit={send}>
+        <div className="contact-buttons">
+          <a href={`mailto:${profile.email}`} className="button button-solid">
+            Email me
+          </a>
+          <a href={profile.links.linkedin} target="_blank" rel="noreferrer" className="button button-ghost">
+            <FaLinkedin aria-hidden="true" /> LinkedIn
+          </a>
+          <a href={profile.links.github} target="_blank" rel="noreferrer" className="button button-ghost">
+            <FaGithub aria-hidden="true" /> GitHub
+          </a>
+        </div>
+        <p className="contact-email">{profile.email}</p>
+
+        <form className="card contact-form" onSubmit={send}>
           <label>
             Name
             <input name="name" value={form.name} onChange={update} autoComplete="name" required />
           </label>
           <label>
             Email
-            <input
-              name="email"
-              type="email"
-              value={form.email}
-              onChange={update}
-              autoComplete="email"
-              required
-            />
+            <input name="email" type="email" value={form.email} onChange={update} autoComplete="email" required />
           </label>
           <label>
             Message
