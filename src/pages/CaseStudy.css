@@ -4,8 +4,10 @@
 }
 
 .cs-back {
-  display: inline-block;
-  margin-bottom: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 1.5rem;
   font-size: 0.85rem;
 }
 

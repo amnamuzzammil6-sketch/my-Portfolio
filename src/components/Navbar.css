@@ -17,6 +17,9 @@
 
 .navbar-name {
   justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -58,7 +61,8 @@
 
 .navbar-toggle {
   display: none;
-  padding: 0.5rem 1rem;
+  min-height: 44px;
+  padding: 0.5rem 1.15rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--surface);
