@@ -1,47 +1,48 @@
 import { Link } from "react-router-dom";
-import { profile } from "../data/profile";
 import "./Hero.css";
 
 export default function Hero() {
   return (
-    <section className="hero page" aria-labelledby="hero-title">
-      <p className="hero-intro">
-        {profile.name}, {profile.role} in {profile.location.split(",")[0]}
-      </p>
+    <section className="hero" aria-labelledby="hero-title">
+      <span className="hero-blob hero-blob-a" aria-hidden="true" />
+      <span className="hero-blob hero-blob-b" aria-hidden="true" />
 
-      <div className="spec">
+      <div className="hero-inner rise">
+        <p className="eyebrow">Portfolio</p>
+
         <h1 id="hero-title" className="hero-title">
-          I design interfaces, then build them in React.
+          Amna Muzzammil<span className="hero-dot">.</span>
         </h1>
-        <span className="spec-frame" aria-hidden="true">
-          <i className="handle tl" />
-          <i className="handle tr" />
-          <i className="handle bl" />
-          <i className="handle br" />
-        </span>
-        <span className="spec-tag" aria-hidden="true">
-          H1, Bricolage Grotesque Bold
-        </span>
+
+        <p className="hero-roles">IT Student · UX Designer · React Developer</p>
+
+        <p className="hero-lede">
+          Designing user-centered interfaces, building React front ends, and
+          turning live data into clear dashboards.
+        </p>
+
+        <div className="hero-actions">
+          <Link to="/#projects" className="button button-solid">
+            View work
+          </Link>
+          <Link to="/#contact" className="button button-ghost">
+            Contact me →
+          </Link>
+        </div>
       </div>
 
-      <div className="spec-gap" aria-hidden="true">
-        <span>40</span>
-      </div>
-
-      <p className="hero-lede">
-        I start with the people who will use the product: research, user flows
-        and wireframes in Figma. Then I turn those designs into fast, accessible
-        front ends. Previously a junior software engineer at COMMTEL.
-      </p>
-
-      <div className="hero-actions">
-        <Link to="/#work" className="button button-solid">
-          See my work
-        </Link>
-        <a href={`mailto:${profile.email}`} className="button button-ghost">
-          Email me
-        </a>
-      </div>
+      <button
+        type="button"
+        className="scroll-cue"
+        aria-label="Scroll to the about section"
+        onClick={() =>
+          document
+            .getElementById("about")
+            ?.scrollIntoView({ behavior: "smooth" })
+        }
+      >
+        <span />
+      </button>
     </section>
   );
 }
