@@ -16,8 +16,8 @@ function Figure({ src, alt, caption }) {
 export default function FloraCaseStudy() {
   return (
     <article className="case-study page">
-      <Link to="/#work" className="cs-back text-link">
-        Back to all work
+      <Link to="/#projects" className="cs-back text-link">
+        ← Back to all projects
       </Link>
 
       <header className="cs-header">
