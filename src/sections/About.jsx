@@ -1,76 +1,39 @@
-import { certifications, education, experience, tools } from "../data/profile";
-import "./About.css";
+import SectionHeading from "../components/SectionHeading";
+import "./Sections.css";
 
 export default function About() {
   return (
-    <section id="about" className="section page" aria-labelledby="about-title">
-      <h2 id="about-title" className="section-title">
-        About
-      </h2>
+    <section id="about" className="section" aria-labelledby="about-title">
+      <div className="page">
+        <SectionHeading eyebrow="About" title="A little about me." id="about-title" />
 
-      <div className="about-grid">
-        <div className="about-bio">
-          <p>
-            I came to tech from pre-medical studies, and I still approach
-            interfaces the way I learned to approach problems there: understand
-            the person first, then fix what's getting in their way.
-          </p>
-          <p>
-            Today I'm studying Business & Information Technology at the
-            University of the Punjab and building products where design and code
-            meet. I'm comfortable in Figma and in a React codebase, and I like
-            being the person who can talk to both designers and developers.
-          </p>
-          <p>
-            I'm looking for junior front-end or UX engineering roles where good
-            interfaces matter.
-          </p>
+        <div className="about-grid">
+          <div className="about-text">
+            <p>
+              I came to tech from pre-medical studies. Today I'm an IT student
+              at the University of the Punjab, building products where design
+              and code meet.
+            </p>
+            <p>
+              I work in Figma and in React, from user research and wireframes to
+              working front ends. That means I can sit in a design review and a
+              code review and follow both conversations.
+            </p>
+          </div>
+
+          <div className="about-cards">
+            <div className="card fact">
+              <span className="fact-label">Studying</span>
+              <strong>Business &amp; Information Technology</strong>
+              <span>IBIT, University of the Punjab</span>
+            </div>
+            <div className="card fact">
+              <span className="fact-label">Certified</span>
+              <strong>Google UX Design Professional Certificate</strong>
+              <span>Completed December 2025</span>
+            </div>
+          </div>
         </div>
-
-        <dl className="about-facts">
-          <div>
-            <dt>Experience</dt>
-            {experience.map((job) => (
-              <dd key={job.company}>
-                <strong>{job.title}</strong>, {job.company}
-                {job.period && <span className="fact-meta">{job.period}</span>}
-              </dd>
-            ))}
-          </div>
-
-          <div>
-            <dt>Education</dt>
-            {education.map((item) => (
-              <dd key={item.degree}>
-                <strong>{item.degree}</strong>
-                <span className="fact-meta">
-                  {item.school}, {item.period}. {item.note}
-                </span>
-              </dd>
-            ))}
-          </div>
-
-          <div>
-            <dt>Certifications</dt>
-            {certifications.map((cert) => (
-              <dd key={cert.title}>
-                {cert.link ? (
-                  <a href={cert.link} target="_blank" rel="noreferrer" className="text-link">
-                    {cert.title}
-                  </a>
-                ) : (
-                  <strong>{cert.title}</strong>
-                )}
-                <span className="fact-meta">{cert.issuer}</span>
-              </dd>
-            ))}
-          </div>
-
-          <div>
-            <dt>Tools and skills</dt>
-            <dd>{tools.join(", ")}</dd>
-          </div>
-        </dl>
       </div>
     </section>
   );
