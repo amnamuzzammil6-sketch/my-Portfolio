@@ -1,8 +1,7 @@
 .shot {
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 14px;
   background: var(--surface);
 }
 
@@ -16,18 +15,13 @@
 .shot-empty {
   display: grid;
   place-items: center;
-  background-image:
-    linear-gradient(var(--line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line) 1px, transparent 1px);
-  background-size: 24px 24px;
-  background-position: -1px -1px;
+  background: var(--chip);
 }
 
 .shot-empty span {
   padding: 0.4rem 0.9rem;
   background: var(--surface);
-  border: 1px solid var(--line);
-  font-family: var(--font-display);
-  font-size: var(--step-1);
+  border-radius: 999px;
+  font-size: 1rem;
   font-weight: 700;
 }
