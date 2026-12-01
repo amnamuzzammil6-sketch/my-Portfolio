@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="page footer-inner">
         <p>
-          © {new Date().getFullYear()} {profile.name}
+          © {new Date().getFullYear()} {profile.name} · Designed and built with care.
         </p>
         <ul className="footer-links">
           <li>
