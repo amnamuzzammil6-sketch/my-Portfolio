@@ -1,0 +1,46 @@
+.project-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: clamp(3rem, 7vw, 5rem);
+}
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+
+.project-text h3 {
+  font-size: var(--step-2);
+}
+
+.project-role {
+  color: var(--redline);
+  font-weight: 600;
+  font-size: var(--step--1);
+  margin: 0.35rem 0 1rem;
+}
+
+.project-text > p + p {
+  margin-top: 0.75rem;
+}
+
+.project-stack {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 48rem) {
+  .project {
+    grid-template-columns: 1fr;
+  }
+}
