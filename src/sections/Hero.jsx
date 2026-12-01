@@ -35,11 +35,7 @@ export default function Hero() {
         type="button"
         className="scroll-cue"
         aria-label="Scroll to the about section"
-        onClick={() =>
-          document
-            .getElementById("about")
-            ?.scrollIntoView({ behavior: "smooth" })
-        }
+        onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
       >
         <span />
       </button>
