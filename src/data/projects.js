@@ -59,4 +59,18 @@ export const projects = [
       code: "",
     },
   },
+  {
+    slug: "customer-segmentation",
+    tag: "Data analysis",
+    title: "Customer Segmentation",
+    summary:
+      "An analysis of a public online-retail dataset with over 500,000 transactions. I cleaned the data in R, scored every customer on how recently, how often and how much they buy (RFM), and grouped them into five segments. The result recommends a win-back campaign for at-risk customers and a rewards programme for the best ones.",
+    role: "Data analysis with SQL and R",
+    stack: ["SQL", "R", "RFM analysis", "ggplot2"],
+    image: "/work/customer-segmentation.png",
+    links: {
+      code: "https://github.com/amnamuzzammil6-sketch/Retail-Customer-Segmentation-Analysis",
+      sql: "https://github.com/amnamuzzammil6-sketch/Retail-Customer-Segmentation-Analysis/blob/main/RFM_Query.sql",
+    },
+  },
 ];
