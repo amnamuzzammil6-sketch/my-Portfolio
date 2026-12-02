@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import SectionHeading from "../components/SectionHeading";
 import ProjectShot from "../components/ProjectShot";
 import { projects } from "../data/projects";
+import { profile } from "../data/profile";
 import "./Sections.css";
 
 function ExternalLink({ href, children }) {
@@ -44,6 +45,7 @@ export default function Projects() {
                     {links.prototype && <ExternalLink href={links.prototype}>Open prototype</ExternalLink>}
                     {links.live && <ExternalLink href={links.live}>Visit live site</ExternalLink>}
                     {links.code && <ExternalLink href={links.code}>View code</ExternalLink>}
+                    {links.sql && <ExternalLink href={links.sql}>View SQL query</ExternalLink>}
                   </p>
                 </div>
 
@@ -54,6 +56,10 @@ export default function Projects() {
             );
           })}
         </div>
+
+        <p className="projects-more">
+          <ExternalLink href={profile.links.github}>More on GitHub</ExternalLink>
+        </p>
       </div>
     </section>
   );

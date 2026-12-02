@@ -24,21 +24,41 @@ export default function Skills() {
 
           <div className="card">
             <h3 className="group-label">Certifications</h3>
-            {certifications.map((cert) => (
-              <div key={cert.title} className="cert">
-                {cert.link ? (
-                  <a href={cert.link} target="_blank" rel="noreferrer" className="cert-title">
-                    {cert.title} ↗
-                  </a>
-                ) : (
-                  <strong className="cert-title">{cert.title}</strong>
-                )}
-                <span>
-                  {cert.issuer}
-                  {cert.period && ` · ${cert.period}`}
-                </span>
-              </div>
-            ))}
+            {certifications.map((cert) => {
+              const thumb = cert.image && (
+                <img
+                  className="cert-thumb"
+                  src={cert.image}
+                  alt={`${cert.title} certificate`}
+                  loading="lazy"
+                />
+              );
+              return (
+                <div key={cert.title} className="cert">
+                  {thumb &&
+                    (cert.link ? (
+                      <a href={cert.link} target="_blank" rel="noreferrer" aria-label={`View ${cert.title}`}>
+                        {thumb}
+                      </a>
+                    ) : (
+                      thumb
+                    ))}
+                  <div className="cert-text">
+                    {cert.link ? (
+                      <a href={cert.link} target="_blank" rel="noreferrer" className="cert-title">
+                        {cert.title} ↗
+                      </a>
+                    ) : (
+                      <strong className="cert-title">{cert.title}</strong>
+                    )}
+                    <span>
+                      {cert.issuer}
+                      {cert.period && ` · ${cert.period}`}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>

@@ -74,6 +74,7 @@ export const certifications = [
     issuer: "Google, via Coursera",
     period: "Dec 2025",
     link: "https://coursera.org/share/d053f0b8c2c230b110384f1f99553ca2",
+    image: "/assets/certs/google-ux-design.jpg",
   },
   {
     title: "Frontend Web Development",

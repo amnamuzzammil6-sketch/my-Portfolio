@@ -215,8 +215,21 @@
 }
 
 .cert {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cert-text {
   display: grid;
   gap: 0.15rem;
+}
+
+.cert-thumb {
+  width: 112px;
+  flex: none;
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px var(--line), 0 6px 16px -8px rgba(0, 0, 0, 0.25);
 }
 
 .cert + .cert {
@@ -232,7 +245,7 @@ a.cert-title:hover {
   color: var(--accent);
 }
 
-.cert span {
+.cert-text span {
   color: var(--muted);
   font-size: 0.88rem;
 }
@@ -254,4 +267,9 @@ a.cert-title:hover {
   .project-media {
     order: -1;
   }
+}
+
+.projects-more {
+  margin-top: 2rem;
+  text-align: center;
 }
