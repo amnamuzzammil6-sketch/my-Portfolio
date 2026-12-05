@@ -32,6 +32,20 @@ export const projects = [
     },
   },
   {
+    slug: "naam-coffee",
+    tag: "Brand and front end",
+    title: "NAAM Coffee",
+    summary:
+      "A landing page for a new café brand with the line \"Every cup has a story.\" I took the cream and espresso look from its social media and turned it into a one-page site with signature drinks, a tabbed menu and gentle scroll animations.",
+    role: "Web design and front end",
+    stack: ["React", "Vite", "CSS", "Responsive design"],
+    image: "/work/naam-coffee.png",
+    links: {
+      live: "https://naam-coffee.vercel.app",
+      code: "",
+    },
+  },
+  {
     slug: "koffiracha",
     tag: "Front end",
     title: "Koffiracha",
